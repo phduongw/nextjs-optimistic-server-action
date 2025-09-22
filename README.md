@@ -1,0 +1,11 @@
+## OPTIMISTIC UPDATING
+- Là 1 khái niệm cũng như là 1 pattern.
+- Nó kiểu như là sẽ update giao diện trước, trước khi việc thay đổi dữ liệu được lưu vào database.
+- React hỗ trợ chúng ta việc đó bằng 1 hook được gọi là [useOptimistic]().
+  - Khi gọi [useOptimistic]():
+    - Tham số đầu tiên nhận vào là data mà ta muốn bắt đầu.
+    - Tham số thứ 2 sẽ là 1 callback. Callback này sẽ có tham số đầu tiên là previous data, tham số thứ 2 sẽ là dữ liệu giúp ta thực hiện thay đổi dữ liệu.
+    - Nó trả về 1 array với 2 phần tử:
+      - Phần tử đầu tiên: Là data đã được update.
+      - Phần tử thứ 2: Sẽ là 1 function giúp ta kích hoạt việc optimistic update.
+- Khi sử dụng [useOptimistic](), Component cần phải là 1 Client Component.
